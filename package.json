@@ -1,0 +1,24 @@
+{
+  "name": "justice-arena-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The landing page of Justice Arena.",
+  "scripts": {
+    "dev": "next dev --port 3100",
+    "build": "next build",
+    "start": "next start --port 3100",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": { "node": "24.x" },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}
